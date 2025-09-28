@@ -1,1 +1,1 @@
-Hello from sample txt
+Hello from sample txt New line for git
